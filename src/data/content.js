@@ -155,7 +155,7 @@ export const projects = [
       "CRM analytics & investor relationship tracking",
     ],
     tech: ["Next.js", "TypeScript", "LLMs", "PostgreSQL", "Analytics"],
-    live: "",
+    live: "https://fundforge-one.vercel.app/",
     github: "",
   },
   {
